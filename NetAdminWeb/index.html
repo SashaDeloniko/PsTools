@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta name="theme-color" content="#0e1621" />
+<title>NetAdmin Web — управление ПК</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>NetAdmin Web</h1>
+    <div class="subtitle">Выберите один компьютер и команду</div>
+  </header>
+
+  <div class="status" id="status">Загрузка…</div>
+
+  <section class="block">
+    <h2>Команды</h2>
+    <div class="commands" id="commands"></div>
+  </section>
+
+  <section class="block">
+    <h2>Компьютеры <span id="pcCount" class="count"></span></h2>
+    <div class="list" id="list"></div>
+  </section>
+
+  <section class="block">
+    <h2>Выполнить</h2>
+    <input id="command" class="command" type="text" value="hostname" placeholder="своя команда" />
+    <input id="chatId" class="chat" type="text" placeholder="chat_id (если не определился)" />
+    <button id="run" class="run">Выполнить на выбранном ПК</button>
+    <div class="result" id="result">Готово.</div>
+  </section>
+
+  <section class="block">
+    <h2>История</h2>
+    <div class="history" id="history">Пусто.</div>
+    <button id="clearHistory" class="small">Очистить историю</button>
+  </section>
+
+  <footer>NetAdmin • GitHub Pages • Telegram Web App</footer>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script src="data.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

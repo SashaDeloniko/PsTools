@@ -1,0 +1,6 @@
+{
+  "BotToken": "9066917705:AAEkkLLsdZd4LHMrzCLVURQdZ3caoVgbfN8",
+  "AllowedChatIds": ["7525715855", "752571585", "-7525715855"],
+  "ToolkitRoot": "C:\\Users\\Neoforzik\\Desktop\\RemoteAdminToolkit",
+  "ExecutorScript": "scripts\\run-command.ps1"
+}
